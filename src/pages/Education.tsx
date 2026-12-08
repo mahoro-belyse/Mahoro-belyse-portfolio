@@ -31,9 +31,14 @@ type TimelineItemProps = {
 // Data
 const education: EducationItem[] = [
   {
+    title:"Master of Science in Information Technology",
+    institution:"university of kigali",
+    year: "2026 - present",
+  },
+  {
     title: "Bachelor of Business Information communication and Technology",
     institution: "MKU University, Rwanda",
-    year: "2023 - 2025",
+    year: "2023 - 2026",
   },
   {
     title: "Math , econimics and computer science",

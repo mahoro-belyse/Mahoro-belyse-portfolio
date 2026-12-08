@@ -1,7 +1,7 @@
 import { motion, AnimatePresence } from "framer-motion";
 import Navbar from "../components/portfolio/Navbar";
 import { useTheme } from "../lib/ThemeContext";
-import { ExternalLink, X, ArrowLeft } from "lucide-react";
+import { ExternalLink, X, ArrowLeft, } from "lucide-react";
 import { FaGithub } from "react-icons/fa";
 import type { ReactElement } from "react";
 import { useState } from "react";
@@ -18,6 +18,7 @@ import collab from "../assets/project/teamcollab.png";
 import gov from "../assets/project/goverment.png";
 import KGLConnect from "../assets/project/KGLConnect.png";
 import me from "../assets/project/portfolio.png";
+import afterclass from "../assets/project/afterclass.png"
 
 // Types
 type Project = {
@@ -38,6 +39,15 @@ type ProjectCardProps = {
 
 // Data
 const projects: Project[] = [
+  {
+    title: "AfterClass Kigali",
+description:"A responsive web app that helps parents find and book after-school activities. Users can search by age, area, and budget, add clubs to a visual weekly timetable, and save their plans securely to the cloud.",
+image: afterclass,
+tags: ["HTML/CSS "," Javascript ","Express","MongoDB atlas"],
+category:"Full Stack",
+github: "https://github.com/mahoro-belyse/AfterKigali.git",
+demo:"https://afterkigali.netlify.app/",
+  },
   {
     title: "MKU Graduands Clearance Management System",
     description:
